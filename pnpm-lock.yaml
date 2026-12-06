@@ -6,7 +6,7 @@ settings:
 
 patchedDependencies:
   notiflix@3.2.6:
-    hash: f2s2buz6odzvxrmjolita4rdhe
+    hash: 0ce2b35c270cb136e4337596ac296659de8408bf195aef0ad8ebf490add55c23
     path: patches/notiflix@3.2.6.patch
 
 importers:
